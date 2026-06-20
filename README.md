@@ -7,6 +7,15 @@ A full-stack, production-ready, containerized application for managing products,
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+## 🔗 Live Deployments & Deliverables
+
+*   **Live Web Application (Vercel Frontend)**: [https://inventory-order-system-six.vercel.app](https://inventory-order-system-six.vercel.app)
+*   **Live Backend API (Render)**: [https://inventory-backend-1sbt.onrender.com](https://inventory-backend-1sbt.onrender.com)
+*   **Swagger API Documentation**: [https://inventory-backend-1sbt.onrender.com/docs](https://inventory-backend-1sbt.onrender.com/docs)
+*   **Docker Hub Backend Image**: [https://hub.docker.com/r/aniketpandey0145/inventory-backend](https://hub.docker.com/r/aniketpandey0145/inventory-backend)
+*   **GitHub Repository**: [https://github.com/aniket-pandey1/inventory-order-system](https://github.com/aniket-pandey1/inventory-order-system)
+
+---
 ## 🏗️ Architecture
 
 ```
